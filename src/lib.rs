@@ -31,6 +31,8 @@
 pub mod server;
 pub mod tpu_client;
 pub mod constants;
+pub mod solstream;
 
 pub use server::BifrostServer;
 pub use tpu_client::TpuConnectionManager;
+pub use solstream::SolStream;

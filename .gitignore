@@ -2,3 +2,5 @@
 /test-ledger
 certs/*.pem
 certs/*.key
+.md
+*.md
